@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: sleepy-fermat-bfb591d904-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: sleepy-fermat-bfb591d904
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
